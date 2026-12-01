@@ -271,8 +271,10 @@ operator:
 
   image:
     # -- source code: https://github.com/kubescape/operator
-    repository: quay.io/kubescape/operator
-    tag: v0.2.41
+    # Kubescape operator v0.2.41 with a fix for a hang that stops all scanning after about 4 months
+    # (source: tag v0.2.41 plus one patch, see the image's RELEASE label).
+    repository: ghcr.io/mitigant/kubescape-operator
+    tag: v0.2.41-mtg.1
     pullPolicy: IfNotPresent
 
   service:
